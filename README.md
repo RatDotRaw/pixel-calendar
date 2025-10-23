@@ -4,6 +4,9 @@
 
 A silly little program to draw on a git commit calender
 
+> [!NOTE]
+> Pre compiled binary blobs are available on the release page!
+
 ## How To Use
 
 > [!TIP]
